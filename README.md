@@ -12,3 +12,4 @@ academique des etudiants.
 - Pandas
 - Scikit-learn
 - Git et GitHub
+## Les fonctionnalités prévues
