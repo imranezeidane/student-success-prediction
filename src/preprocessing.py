@@ -4,3 +4,6 @@ return data.isnull().sum()
 def clean_data(data):
 """Supprimer les lignes contenant des valeurs manquantes."""
 return data.dropna()
+
+already added
+
